@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     url: "/",
     images: [
       {
-        url: "/og-image.jpg",
+        url: 'https://kovalevvova.github.io/ps-site/og-image.png',
         width: 1200,
         height: 630,
         alt: "ООО РПСС — пожарная безопасность",
