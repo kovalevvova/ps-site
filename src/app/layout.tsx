@@ -94,53 +94,17 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const breadcrumbSchema = {"@type": "BreadcrumbList", itemListElement: [{"@type": "ListItem", position: 1, name: "Главная", item: "https://rps-sign.ru"}]};
+  const contactSchema = {"@type": "ContactPoint", telephone: "+7-821-54-21-286", contactType: "sales", areaServed: "RU", availableLanguage: "Russian"};
+  const webSiteSchema = {"@type": "WebSite", name: "ООО РПСС (РПСС)", url: "https://rps-sign.ru", potentialAction: {"@type": "SearchAction", target: "https://rps-sign.ru/?q={search_term_string}", queryInput: "required name=search_term_string"}};
   return (
     <html lang="ru" className={inter.variable}>
       <body className="font-sans">
         {children}
-        <Organization schema={{
-          "@type": "Organization",
-          name: "ООО РПСС (Региональная пожарно-спасательная служба)",
-          alternateName: "РПС Сигнализация",
-          url: "https://rps-sign.ru",
-          logo: "https://rps-sign.ru/logo.png",
-          telephone: "+7-821-54-21-286",
-          email: "info@rps-sign.ru",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "ул. Советская, д. 13",
-            addressLocality: "Усинск",
-            addressRegion: "Республика Коми",
-            postalCode: "169300",
-            addressCountry: "RU",
-          },
-          foundingDate: "2014",
-          description: "Проектирование, монтаж и обслуживание пожарной сигнализации, СКУД и видеонаблюдения.",
-          areaServed: { "@type": "AdministrativeArea", name: "Республика Коми" },
-        } />
-        <WebSite schema={{
-          "@type": "WebSite",
-          name: "ООО РПСС (РПСС)",
-          url: "https://rps-sign.ru",
-          potentialAction: {
-            "@type": "SearchAction",
-            target: "https://rps-sign.ru/?q={search_term_string}",
-            "query-input": "required name=search_term_string",
-          },
-        }} />
-        <BreadcrumbList schema={{
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            { "@type": "ListItem", position: 1, name: "Главная", item: "https://rps-sign.ru" },
-          ],
-        }} />
-        <ContactPoint schema={{
-          "@type": "ContactPoint",
-          telephone: "+7-821-54-21-286",
-          contactType: "sales",
-          areaServed: "RU",
-          availableLanguage: "Russian",
-        }} />
+        <Organization schema={{"@type": "Organization"}} />
+        <WebSite schema={webSiteSchema} />
+        <BreadcrumbList schema={breadcrumbSchema} />
+        <ContactPoint schema={contactSchema} />
       </body>
     </html>
   );
