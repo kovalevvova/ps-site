@@ -1,0 +1,40 @@
+ ⨯ ./src/app/layout.tsx:78:1
+Module not found: Can't resolve '@/components/schema'
+[0m [90m 76 |[39m }[33m;[39m[0m
+[0m [90m 77 |[39m[0m
+[0m[31m[1m>[22m[39m[90m 78 |[39m [36mimport[39m {[0m
+[0m [90m    |[39m [31m[1m^[22m[39m[0m
+[0m [90m 79 |[39m   [33mLocalBusiness[39m[33m,[39m[0m
+[0m [90m 80 |[39m   [33mOrganization[39m[33m,[39m[0m
+[0m [90m 81 |[39m   [33mWebSite[39m[33m,[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ⨯ ./src/app/layout.tsx:78:1
+Module not found: Can't resolve '@/components/schema'
+[0m [90m 76 |[39m }[33m;[39m[0m
+[0m [90m 77 |[39m[0m
+[0m[31m[1m>[22m[39m[90m 78 |[39m [36mimport[39m {[0m
+[0m [90m    |[39m [31m[1m^[22m[39m[0m
+[0m [90m 79 |[39m   [33mLocalBusiness[39m[33m,[39m[0m
+[0m [90m 80 |[39m   [33mOrganization[39m[33m,[39m[0m
+[0m [90m 81 |[39m   [33mWebSite[39m[33m,[39m[0m
+
+https://nextjs.org/docs/messages/module-not-found
+ ⚠ Fast Refresh had to perform a full reload when space\\ps-site\\node_modules\\next\\font\\google\\target.css?{\"path\":\"src\\\\app\\\\layout.tsx\",\"import\":\"Inter\",\"arguments\":[{\"subsets\":[\"cyrillic\",\"latin\"],\"variable\":\"--font-inter\",\"display\":\"swap\"}],\"variableName\":\"inter\"}","ids":[]}, space\\ps-site\\src\\app\\globals.css","ids":[]}, space\\ps-site\\src\\components\\schema.tsx","ids":["Organization","WebSite","BreadcrumbList","ContactPoint"]} changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'E:\Projects\DeepSeek_Workspace\ps-site\.next\server\app\_not-found'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving '../../../../.next/server/app/_not-found/page' in E:\Projects\DeepSeek_Workspace\ps-site\node_modules\next\dist\server for build dependencies doesn't lead to expected result 'E:\Projects\DeepSeek_Workspace\ps-site\.next\server\app\_not-found\page.js', but to 'Error: Can't resolve '../../../../.next/server/app/_not-found/page' in 'E:\Projects\DeepSeek_Workspace\ps-site\node_modules\next\dist\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ../../../../.next/server/app/_not-found/page (expected E:\Projects\DeepSeek_Workspace\ps-site\.next\server\app\_not-found\page.js)
+<w>  at file dependencies E:\Projects\DeepSeek_Workspace\ps-site\node_modules\next\dist\server\require.js
+<w>  at file E:\Projects\DeepSeek_Workspace\ps-site\node_modules\next\dist\server\require.js
+<w>  at file dependencies E:\Projects\DeepSeek_Workspace\ps-site\node_modules\next\dist\server\load-components.js
+<w>  at file E:\Projects\DeepSeek_Workspace\ps-site\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies E:\Projects\DeepSeek_Workspace\ps-site\node_modules\next\dist\build\utils.js
+<w>  at file E:\Projects\DeepSeek_Workspace\ps-site\node_modules\next\dist\build\utils.js
+<w>  at file dependencies E:\Projects\DeepSeek_Workspace\ps-site\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at file E:\Projects\DeepSeek_Workspace\ps-site\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w>  at resolve commonjs E:\Projects\DeepSeek_Workspace\ps-site\node_modules\next\dist\build\webpack\loaders\next-route-loader\index.js
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'E:\Projects\DeepSeek_Workspace\ps-site\.next\cache\webpack\client-development\2.pack.gz_' -> 'E:\Projects\DeepSeek_Workspace\ps-site\.next\cache\webpack\client-development\2.pack.gz'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'E:\Projects\DeepSeek_Workspace\ps-site\.next\cache\webpack\client-development\0.pack.gz_' -> 'E:\Projects\DeepSeek_Workspace\ps-site\.next\cache\webpack\client-development\0.pack.gz'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'E:\Projects\DeepSeek_Workspace\ps-site\.next\cache\webpack\server-development\0.pack.gz_' -> 'E:\Projects\DeepSeek_Workspace\ps-site\.next\cache\webpack\server-development\0.pack.gz'
