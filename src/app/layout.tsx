@@ -117,7 +117,7 @@ export default function RootLayout({
           foundingDate: "2014",
           description: "Проектирование, монтаж и обслуживание пожарной сигнализации, СКУД и видеонаблюдения.",
           areaServed: { "@type": "AdministrativeArea", name: "Республика Коми" },
-        } as any} />
+        } />
         <WebSite schema={{
           "@type": "WebSite",
           name: "ООО РПСС (РПСС)",
@@ -127,20 +127,20 @@ export default function RootLayout({
             target: "https://rps-sign.ru/?q={search_term_string}",
             "query-input": "required name=search_term_string",
           },
-        } as any} />
+        }} />
         <BreadcrumbList schema={{
           "@type": "BreadcrumbList",
           itemListElement: [
             { "@type": "ListItem", position: 1, name: "Главная", item: "https://rps-sign.ru" },
           ],
-        } as any} />
+        }} />
         <ContactPoint schema={{
           "@type": "ContactPoint",
           telephone: "+7-821-54-21-286",
           contactType: "sales",
           areaServed: "RU",
           availableLanguage: "Russian",
-        } as any} />
+        }} />
       </body>
     </html>
   );

@@ -1,7 +1,6 @@
 "use client";
 
 import Script from "next/script";
-import type { ReactNode } from "react";
 
 interface SchemaProps {
   schema: Record<string, unknown>;
