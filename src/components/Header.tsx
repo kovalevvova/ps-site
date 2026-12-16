@@ -17,9 +17,6 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Сохраняем предыдущий overflow body при закрытии
-  const prevOverflowRef = useRef<string>("");
-
   // Закрытие меню при клике вне его области
   useEffect(() => {
     if (!open) return;
@@ -40,18 +37,17 @@ export function Header() {
     document.addEventListener("mousedown", onClick);
     document.addEventListener("keydown", onKey);
 
-    // Сохраняем текущий overflow body, если ещё не сохранён
-    if (prevOverflowRef.current === "") {
-      prevOverflowRef.current = document.body.style.overflow || "auto";
-    }
-    // Блокируем скролл body
-    document.body.style.overflow = "hidden";
     return () => {
       document.removeEventListener("mousedown", onClick);
       document.removeEventListener("keydown", onKey);
-      // Восстанавливаем предыдущий overflow body
-      document.body.style.overflow = prevOverflowRef.current || "auto";
-      prevOverflowRef.current = "";
+    };
+  }, [open]);
+
+  // Управление скроллом body при изменении состояния меню
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
     };
   }, [open]);
 
@@ -115,7 +111,7 @@ export function Header() {
         <div
           id="mobile-navigation"
           ref={navRef}
-          className="fixed inset-x-0 top-20 z-[100] border-t border-white/10 bg-navy lg:hidden"
+          className="fixed inset-x-0 top-20 z-[100] border-t border-white/10 bg-navy shadow-2xl lg:hidden"
         >
           <nav className="flex flex-col px-4 pb-6 pt-4" aria-label="Мобильная навигация">
             {navigation.map((item) => (
