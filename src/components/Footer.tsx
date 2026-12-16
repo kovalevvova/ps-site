@@ -6,9 +6,9 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-white/10 bg-[#141424] py-14">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.3fr_0.7fr_1fr]">
+    <footer className="border-t border-white/10 bg-[#141424] py-12 sm:py-14">
+      <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-6 lg:px-8">
+        <div className="grid gap-8 sm:gap-10 md:grid-cols-2 lg:grid-cols-[1.3fr_0.7fr_1fr]">
           <div>
             <Logo />
             <p className="mt-5 max-w-sm text-sm leading-6 text-white/45">

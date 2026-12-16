@@ -42,8 +42,8 @@ const services = [
 
 export function Services() {
   return (
-    <section id="services" className="scroll-mt-24 bg-white py-20 sm:py-24 lg:py-28">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section id="services" className="scroll-mt-24 bg-white py-16 sm:py-20 md:py-24 lg:py-28">
+      <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-6 lg:px-8">
         <Reveal>
           <SectionHeading
             eyebrow="Услуги"
@@ -57,10 +57,10 @@ export function Services() {
           />
         </Reveal>
 
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid gap-5 sm:grid-cols-2">
           {services.map((service, index) => (
             <Reveal key={service.title} delay={index * 0.08} className="h-full">
-              <article className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-navy/[0.08] bg-white p-7 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-accent/30 hover:shadow-glow sm:p-8">
+              <article className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-navy/[0.08] bg-white p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-accent/30 hover:shadow-glow sm:p-7 md:p-8">
                 <div
                   className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-accent transition-transform duration-300 group-hover:scale-x-100"
                   aria-hidden="true"

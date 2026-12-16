@@ -57,8 +57,8 @@ const advantages: Advantage[] = [
 
 export function Advantages() {
   return (
-    <section id="advantages" className="scroll-mt-24 bg-white py-20 sm:py-24 lg:py-28">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section id="advantages" className="scroll-mt-24 bg-white py-16 sm:py-20 md:py-24 lg:py-28">
+      <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-6 lg:px-8">
         <Reveal>
           <SectionHeading
             eyebrow="Преимущества"
@@ -72,10 +72,10 @@ export function Advantages() {
           />
         </Reveal>
 
-        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {advantages.map((advantage, index) => (
             <Reveal key={advantage.title} delay={index * 0.07} className="h-full">
-              <article className="group h-full rounded-2xl border border-navy/[0.07] bg-mist p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/25 hover:bg-white hover:shadow-soft sm:p-7">
+              <article className="group h-full rounded-2xl border border-navy/[0.07] bg-mist p-5 transition-all duration-300 hover:-translate-y-1 hover:border-accent/25 hover:bg-white hover:shadow-soft sm:p-6 md:p-7">
                 <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-white text-accent shadow-sm transition-colors duration-300 group-hover:bg-accent group-hover:text-white">
                   <advantage.icon className="h-6 w-6" aria-hidden="true" />
                 </span>

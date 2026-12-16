@@ -51,27 +51,27 @@ export function Header() {
         scrolled ? "shadow-[0_18px_40px_-24px_rgba(0,0,0,0.8)]" : ""
       }`}
     >
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-3 px-4 sm:gap-4 sm:px-5 md:px-6 lg:px-8">
         <Logo />
 
         {/* Десктоп навигация */}
         <nav
           ref={navRef}
-          className="hidden items-center gap-1 lg:flex"
+          className="hidden items-center gap-1 md:flex"
           aria-label="Основная навигация"
         >
           {navigation.map((item) => (
             <a
               key={item.href}
               href={item.href}
-              className="relative px-4 py-2 text-sm font-semibold text-white/65 transition-colors hover:text-white"
+              className="relative px-3 py-2 text-sm font-semibold text-white/65 transition-colors hover:text-white md:px-4"
             >
               {item.label}
             </a>
           ))}
         </nav>
 
-        <div className="hidden items-center gap-4 lg:flex">
+        <div className="hidden items-center gap-3 md:gap-4 lg:flex">
           <a
             href={site.phoneHref}
             className="hidden items-center gap-2 text-sm font-bold text-white/80 transition-colors hover:text-accent xl:flex"
@@ -81,7 +81,7 @@ export function Header() {
           </a>
           <a
             href="#contact"
-            className="animate-cta-pulse inline-flex items-center justify-center rounded-xl bg-accent px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-accent-dark"
+            className="animate-cta-pulse inline-flex items-center justify-center rounded-xl bg-accent px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-accent-dark sm:px-5 sm:py-3"
           >
             Заказать звонок
           </a>
