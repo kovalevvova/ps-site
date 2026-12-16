@@ -15,8 +15,8 @@ const categoryColors: Record<string, string> = {
 
 export function Portfolio() {
   return (
-    <section id="portfolio" className="scroll-mt-24 bg-white py-20 sm:py-24 lg:py-28">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section id="portfolio" className="scroll-mt-24 bg-white py-16 sm:py-20 lg:py-24 lg:py-28">
+      <div className="mx-auto max-w-7xl px-3 sm:px-4 md:px-6 lg:px-8">
         <Reveal>
           <SectionHeading
             eyebrow="Проекты"
@@ -30,10 +30,10 @@ export function Portfolio() {
           />
         </Reveal>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-4 sm:gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
           {portfolio.map((project, index) => (
             <Reveal key={index} delay={index * 0.06} className="h-full">
-              <article className="group relative h-full overflow-hidden rounded-2xl border border-navy/[0.08] bg-mist p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/25 hover:bg-white hover:shadow-soft">
+              <article className="group relative h-full overflow-hidden rounded-xl sm:rounded-2xl border border-navy/[0.08] bg-mist p-4 sm:p-5 md:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-accent/25 hover:bg-white hover:shadow-soft">
                 {/* Category badge */}
                 <div className="mb-4 flex items-center gap-3">
                   <span

@@ -70,13 +70,13 @@ export function Stats() {
         aria-hidden="true"
       />
 
-      <div className="relative mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 sm:grid-cols-2 sm:gap-10 lg:grid-cols-4 lg:gap-12 lg:px-8">
+      <div className="relative mx-auto grid max-w-7xl grid-cols-2 gap-6 sm:gap-8 px-3 sm:px-4 sm:grid-cols-2 sm:gap-10 lg:grid-cols-4 lg:gap-12 lg:px-8">
         {stats.map((stat) => (
           <div key={stat.label} className="text-center">
-            <p className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
+            <p className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
               <Counter value={stat.value} suffix={stat.suffix} />
             </p>
-            <p className="mt-2 text-xs font-semibold uppercase tracking-[0.16em] text-white/40 sm:text-sm sm:normal-case sm:tracking-normal">
+            <p className="mt-1.5 sm:mt-2 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-white/40 sm:text-sm sm:normal-case sm:tracking-normal">
               {stat.label}
             </p>
           </div>

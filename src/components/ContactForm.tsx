@@ -65,9 +65,9 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} className="space-y-5" noValidate>
+    <form onSubmit={handleSubmit(onSubmit)} className="space-y-3.5 sm:space-y-5" noValidate>
       <div>
-        <label htmlFor="name" className="mb-2 block text-sm font-bold text-navy">
+        <label htmlFor="name" className="mb-1.5 sm:mb-2 block text-xs sm:text-sm font-bold text-navy">
           Ваше имя <span className="text-accent">*</span>
         </label>
         <input
@@ -81,14 +81,14 @@ export function ContactForm() {
           {...register("name")}
         />
         {errors.name && (
-          <p id="name-error" className="mt-1.5 text-xs font-semibold text-accent">
+          <p id="name-error" className="mt-1 sm:mt-1.5 text-[11px] sm:text-xs font-semibold text-accent">
             {errors.name.message}
           </p>
         )}
       </div>
 
       <div>
-        <label htmlFor="phone" className="mb-2 block text-sm font-bold text-navy">
+        <label htmlFor="phone" className="mb-1.5 sm:mb-2 block text-xs sm:text-sm font-bold text-navy">
           Телефон <span className="text-accent">*</span>
         </label>
         <input
@@ -102,19 +102,19 @@ export function ContactForm() {
           {...register("phone")}
         />
         {errors.phone && (
-          <p id="phone-error" className="mt-1.5 text-xs font-semibold text-accent">
+          <p id="phone-error" className="mt-1 sm:mt-1.5 text-[11px] sm:text-xs font-semibold text-accent">
             {errors.phone.message}
           </p>
         )}
       </div>
 
       <div>
-        <label htmlFor="message" className="mb-2 block text-sm font-bold text-navy">
+        <label htmlFor="message" className="mb-1.5 sm:mb-2 block text-xs sm:text-sm font-bold text-navy">
           Сообщение
         </label>
         <textarea
           id="message"
-          rows={4}
+          rows={3}
           placeholder="Коротко опишите объект или задачу"
           className={`${inputClass} resize-none ${
             errors.message ? "border-accent" : "border-navy/10"
@@ -124,7 +124,7 @@ export function ContactForm() {
           {...register("message")}
         />
         {errors.message && (
-          <p id="message-error" className="mt-1.5 text-xs font-semibold text-accent">
+          <p id="message-error" className="mt-1 sm:mt-1.5 text-[11px] sm:text-xs font-semibold text-accent">
             {errors.message.message}
           </p>
         )}
@@ -133,13 +133,13 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="group inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-5 py-3.5 text-sm font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-accent-dark disabled:pointer-events-none disabled:opacity-60"
+        className="group inline-flex w-full items-center justify-center gap-1.5 sm:gap-2 rounded-xl bg-accent px-4 sm:px-5 py-3 sm:py-3.5 text-xs sm:text-sm font-bold text-white transition-all hover:-translate-y-0.5 hover:bg-accent-dark disabled:pointer-events-none disabled:opacity-60 min-h-[44px]"
       >
         {isSubmitting ? "Отправляем..." : "Отправить заявку"}
-        <Send className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+        <Send className="h-3.5 sm:h-4 w-3.5 sm:w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
       </button>
 
-      <p className="text-center text-[11px] leading-5 text-navy/40">
+      <p className="mt-2 sm:mt-3 text-center text-[10px] sm:text-[11px] leading-4 sm:leading-5 text-navy/40">
         Нажимая кнопку, вы соглашаетесь на обработку персональных данных.
       </p>
     </form>

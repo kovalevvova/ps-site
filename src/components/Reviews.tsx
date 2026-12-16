@@ -23,8 +23,8 @@ function StarRating({ rating }: { rating: number }) {
 
 export function Reviews() {
   return (
-    <section id="reviews" className="scroll-mt-24 bg-mist py-20 sm:py-24 lg:py-28">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section id="reviews" className="scroll-mt-24 bg-mist py-14 sm:py-18 lg:py-22 lg:py-28">
+      <div className="mx-auto max-w-7xl px-3 sm:px-4 md:px-6 lg:px-8">
         <Reveal>
           <SectionHeading
             eyebrow="Отзывы"
@@ -38,21 +38,21 @@ export function Reviews() {
           />
         </Reveal>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-3.5 sm:gap-4 md:gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
           {reviews.map((review, index) => (
             <Reveal key={index} delay={index * 0.06} className="h-full">
-              <article className="group h-full rounded-2xl border border-navy/[0.08] bg-white p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-accent/25 hover:shadow-glow sm:p-7">
+              <article className="group h-full rounded-xl sm:rounded-2xl border border-navy/[0.08] bg-white p-4 sm:p-5 md:p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-accent/25 hover:shadow-glow">
                 <StarRating rating={review.rating} />
-                <p className="mt-4 text-sm leading-7 text-navy/65 italic">
+                <p className="mt-2.5 sm:mt-3 text-xs sm:text-sm leading-5 sm:leading-6 text-navy/65 italic">
                   «{review.text}»
                 </p>
-                <div className="mt-5 flex items-center gap-3 border-t border-navy/[0.07] pt-4">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent/10 text-sm font-bold text-accent">
+                <div className="mt-3.5 sm:mt-4 flex items-center gap-2 border-t border-navy/[0.07] pt-3 sm:pt-3.5">
+                  <div className="flex h-8 w-8 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-full bg-accent/10 text-xs font-bold text-accent">
                     {review.name[0]}
                   </div>
                   <div>
-                    <p className="text-sm font-bold text-navy">{review.name}</p>
-                    <p className="text-xs text-navy/45">{review.role}</p>
+                    <p className="text-xs sm:text-sm font-bold text-navy">{review.name}</p>
+                    <p className="text-[10px] sm:text-[11px] text-navy/45">{review.role}</p>
                   </div>
                 </div>
               </article>
