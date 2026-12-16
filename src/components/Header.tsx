@@ -105,7 +105,7 @@ export function Header() {
         <div
           id="mobile-navigation"
           ref={navRef}
-          className="fixed inset-x-0 top-20 z-40 border-t border-white/10 bg-navy/98 backdrop-blur-xl lg:hidden"
+          className="fixed inset-x-0 top-20 z-[60] border-t border-white/10 bg-navy/98 backdrop-blur-xl lg:hidden"
         >
           <nav className="flex flex-col px-4 pb-6 pt-4" aria-label="Мобильная навигация">
             {navigation.map((item) => (
