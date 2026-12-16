@@ -39,7 +39,7 @@ export function Hero() {
         <div className="absolute bottom-0 left-1/3 h-56 sm:h-72 w-56 sm:w-72 rounded-full bg-accent/10 blur-3xl" />
       </div>
 
-      <div className="relative mx-auto grid max-w-7xl items-center gap-8 md:gap-10 lg:gap-14 md:grid-cols-2 px-3 sm:px-4 md:px-6 lg:px-8">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-6 sm:gap-12 md:gap-14 lg:gap-20 md:grid-cols-[1fr_1fr] px-3 sm:px-4 md:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -102,7 +102,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 28, scale: 0.98 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.18, ease: "easeOut" }}
-          className="relative mx-auto w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-none"
+          className="relative mx-auto w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-xl"
         >
           <div
             className="absolute -inset-3 sm:-inset-5 rounded-[2rem] sm:rounded-[2.75rem] bg-accent/10 blur-2xl"
@@ -114,7 +114,7 @@ export function Hero() {
                 <p className="text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.2em] sm:tracking-[0.22em] text-white/40">
                   Объект под защитой
                 </p>
-                <p className="mt-1.5 sm:mt-2 text-base sm:text-lg font-bold text-white">Система активна</p>
+                <p className="mt-1.5 sm:mt-2 text-base sm:text-lg font-bold text-white break-words">Система активна</p>
               </div>
               <span className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-emerald-400/10 px-2.5 py-0.5 sm:px-3 sm:py-1 text-[9px] sm:text-[11px] font-bold text-emerald-300">
                 <span className="h-1.5 sm:h-2 w-1.5 sm:w-2 animate-pulse rounded-full bg-emerald-400" />
