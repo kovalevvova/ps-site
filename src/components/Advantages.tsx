@@ -72,7 +72,7 @@ export function Advantages() {
           />
         </Reveal>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
           {advantages.map((advantage, index) => (
             <Reveal key={advantage.title} delay={index * 0.07} className="h-full">
               <article className="group h-full rounded-2xl border border-navy/[0.07] bg-mist p-5 transition-all duration-300 hover:-translate-y-1 hover:border-accent/25 hover:bg-white hover:shadow-soft sm:p-6 md:p-7">

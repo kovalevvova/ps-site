@@ -13,7 +13,7 @@ export function About() {
   return (
     <section id="about" className="scroll-mt-24 bg-mist py-16 sm:py-20 md:py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-5 md:px-6 lg:px-8">
-        <div className="grid items-center gap-10 md:gap-12 lg:gap-16 lg:grid-cols-2">
+        <div className="grid items-center gap-10 md:gap-12 lg:gap-16 md:grid-cols-2">
           <Reveal>
             <SectionHeading
               align="left"

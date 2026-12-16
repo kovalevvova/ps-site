@@ -70,7 +70,7 @@ export function Stats() {
         aria-hidden="true"
       />
 
-      <div className="relative mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 sm:px-6 lg:grid-cols-4 lg:px-8">
+      <div className="relative mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 sm:grid-cols-2 sm:gap-10 lg:grid-cols-4 lg:gap-12 lg:px-8">
         {stats.map((stat) => (
           <div key={stat.label} className="text-center">
             <p className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">

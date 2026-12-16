@@ -57,7 +57,7 @@ export function Services() {
           />
         </Reveal>
 
-        <div className="grid gap-5 sm:grid-cols-2">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((service, index) => (
             <Reveal key={service.title} delay={index * 0.08} className="h-full">
               <article className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-navy/[0.08] bg-white p-6 shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-accent/30 hover:shadow-glow sm:p-7 md:p-8">
